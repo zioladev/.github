@@ -14,12 +14,17 @@
 
 | Project | What it is | Status |
 | :-- | :-- | :-- |
-| [**sirocco.gallery**](https://sirocco.gallery) | A design system that defends itself, live as a WebMCP provider. | Live |
 | [**swatchdog.dev**](https://swatchdog.dev) | The drift check for AI-built apps, over MCP. | Free · Anthropic Connector Directory |
+| [**WebMCP Provider Stack**](https://www.ziola.dev/stack.html) | Six open packages for the WebMCP provider surface. | npm · apache-2.0 |
+| [**axiomdrift.ai**](https://www.axiomdrift.ai) | Long-form human–LLM interaction, studied as structure. | Research |
+
+## Bench / Working Prototypes
+| Project | What it is | Status |
+| :-- | :-- | :-- |
 | [**refraktor.tech**](https://refraktor.tech) | Discover, understand, and execute the tools a page exposes. | Chrome Web Store · Free and Pro |
 | [**treefrog.tech**](https://treefrog.tech) | An interoperable WebMCP town: independent providers one consumer can chain. | Live · v2 queued |
 | [**selvage.dev**](https://selvage.dev) | The transaction boundary for agentic web actions. | In build |
-| [**axiomdrift.ai**](https://axiomdrift.ai) | Long-form human–LLM interaction, studied as structure. | Research |
+
 
 Case notes and live demos at [**ziola.dev/work**](https://www.ziola.dev/work.html).
 
