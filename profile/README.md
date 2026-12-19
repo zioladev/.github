@@ -38,7 +38,7 @@ Case notes and live demos at [**ziola.dev/work**](https://www.ziola.dev/work.htm
 | [**Recast**](https://www.ziola.dev/recast.html) | An outside owner's design contract, fetched over WebMCP at the release gate. | Life After Code · Oct 2026 · [code](https://gitlab.com/gitlab-ai-hackathon/transcend-october-2026/43068859/recast) |
 | [**Signpost**](https://www.ziola.dev/signpost.html) | A stateless capability resolver for WebMCP. It answers where; the agent keeps its plan. | OpenAI WebMCP Challenge · Sep 2026 · [code](https://github.com/zioladev/signpost) |
 
-Up next: **Fetch Frog** for Codegeist 2026 (in build), then **TreeFrog v2** for the Open Agentic Web Challenge (January 2027).
+Up next: **Checking It Twice** for Codegeist 2026, then **Midnight Bureau** (in build) for the Open Agentic Web Challenge (January 2027).
 
 ---
 
