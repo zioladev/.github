@@ -34,11 +34,12 @@ Case notes and live demos at [**ziola.dev/work**](https://www.ziola.dev/work.htm
 
 | Entry | What it is | Entered |
 | :-- | :-- | :-- |
+| [**Checking It Twice**](https://fetchfrog.ziola.dev/story) | An approval in Jira, checked against the file actually sitting on the server. | Codegeist · Dec 2026 · [code](https://github.com/zioladev/fetchfrog-adapter) |
 | [**Did I Ask?**](https://www.ziola.dev/did-i-ask.html) | An agent's order, checked on your device against what you actually asked for. | BuildHybridAI · Nov 2026 · [code](https://github.com/zioladev/did-i-ask) |
 | [**Recast**](https://www.ziola.dev/recast.html) | An outside owner's design contract, fetched over WebMCP at the release gate. | Life After Code · Oct 2026 · [code](https://gitlab.com/gitlab-ai-hackathon/transcend-october-2026/43068859/recast) |
 | [**Signpost**](https://www.ziola.dev/signpost.html) | A stateless capability resolver for WebMCP. It answers where; the agent keeps its plan. | OpenAI WebMCP Challenge · Sep 2026 · [code](https://github.com/zioladev/signpost) |
 
-Up next: **Checking It Twice** for Codegeist 2026, then **Midnight Bureau** (in build) for the Open Agentic Web Challenge (January 2027).
+Up next: **Midnight Bureau** (in build) for the Open Agentic Web Challenge (January 2027).
 
 ---
 
